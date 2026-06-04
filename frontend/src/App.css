@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap');
+
+:root {
+  --primary:    #7CB342;
+  --secondary:  #26A69A;
+  --bg:         #F8FAF8;
+  --card:       #FFFFFF;
+  --border:     #E5E7EB;
+  --text:       #333333;
+  --danger:     #EF4444;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Nunito', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+}
+
+.app { min-height: 100vh; display: flex; flex-direction: column; }
+
+.main-content {
+  max-width: 1200px;
+  width: 100%;
+  margin: 32px auto;
+  padding: 0 32px;
+}
+
+.global-error {
+  background: #fdecea;
+  border: 1px solid #ef9a9a;
+  color: #c62828;
+  padding: 12px 18px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+.top-grid {
+  display: grid;
+  grid-template-columns: 1fr 280px;
+  gap: 24px;
+  margin-bottom: 36px;
+  align-items: start;
+}
+
+.loading {
+  text-align: center;
+  padding: 60px;
+  font-size: 16px;
+  color: #888;
+}
+
+@media (max-width: 900px) {
+  .main-content { padding: 0 16px; margin: 20px auto; }
+  .top-grid { grid-template-columns: 1fr; }
+}
